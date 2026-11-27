@@ -1,0 +1,18 @@
+{
+  "identifier": "screenkits",
+  "name": "ScreenKits",
+  "version": "1.0.0",
+  "author": "Achraf Alloula",
+  "homepage": "https://screenkits.app/mcp/",
+  "icon": "https://screenkits.app/screenkits-tab-icon-64.png",
+  "cloudEndpoint": "https://screenkits.app/api/mcp",
+  "category": "productivity",
+  "description": "Research real mobile app interfaces. Search accessible apps by name or category, browse screen metadata in flow order, view screenshots, and check your usage.",
+  "tags": [
+    "design",
+    "mobile",
+    "ui",
+    "ux",
+    "screenshots"
+  ]
+}
